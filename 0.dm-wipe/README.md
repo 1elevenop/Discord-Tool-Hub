@@ -87,7 +87,7 @@ There is no 14-day limit here. That limit applies to bots' *bulk* delete in serv
 - **Network:** the script only contacts `discord.com`. No other domains, no analytics, no updates from the internet.
 - **Your token:** method 1 never touches it. Method 2 copies the header Discord already sends, keeps it in a local variable, and uses it only for `discord.com` requests. It is never printed, saved to storage, or sent elsewhere. Refreshing the tab clears it.
 - **Check it yourself:** search the file for `fetch(` — every call uses a relative `/api/v9/...` path.
-- **Only use the copy from [this repository](https://github.com/1elevenop/Discord-Tool-Hub/tree/main/dm-wipe).** Forks and re-uploads may be changed.
+- **Only use the copy from [this repository](https://github.com/1elevenop/Discord-Tool-Hub/tree/main/0.dm-wipe).** Forks and re-uploads may be changed.
 
 ## Troubleshooting
 

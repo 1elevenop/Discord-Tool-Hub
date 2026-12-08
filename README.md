@@ -6,7 +6,8 @@ Small, readable tools for Discord users and developers. Each tool lives in its o
 
 | Tool | What it does | How you run it |
 |---|---|---|
-| [DM Wipe](dm-wipe/) | Deletes **your own** messages in one DM or group DM, however old they are. Counts first and asks before it deletes. | Paste into the browser console on discord.com |
+| [DM Wipe](0.dm-wipe/) | Deletes **your own** messages in one DM or group DM, however old they are. Counts first and asks before it deletes. | Paste into the browser console on discord.com |
+| [Complete Quest](1.quest-done/) | Automatically completes Discord quests (Video, Game, Stream, Activity, and Achievement) in the background with anti-detection delays and auto-claim. | Paste into the console on Discord Desktop or discord.com |
 
 ## Ground rules for every tool
 
