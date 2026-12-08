@@ -8,6 +8,10 @@ Small, readable tools for Discord users and developers. Each tool lives in its o
 |---|---|---|
 | [DM Wipe](0.dm-wipe/) | Deletes **your own** messages in one DM or group DM, however old they are. Counts first and asks before it deletes. | Paste into the browser console on discord.com |
 | [Complete Quest](1.quest-done/) | Automatically completes Discord quests (Video, Game, Stream, Activity, and Achievement) in the background with anti-detection delays and auto-claim. | Paste into the console on Discord Desktop or discord.com |
+| [Chat Export](3.chat-export/) | Exports any DM, group DM, or server channel to searchable HTML, Markdown, or JSON. Read-only. | Paste into the console on discord.com or Discord Desktop |
+| [Server Cleaner](4.server-cleaner/) | Audits all your servers with message counts and lets you bulk-leave dead ones safely (dry run first). | Paste into the console on discord.com or Discord Desktop |
+| [Asset Backup](5.asset-backup/) | Downloads all custom emojis, stickers, and soundboard sounds from a server as a `.zip`. | Paste into the console on discord.com or Discord Desktop |
+| [Account Backup](6.account-backup/) | Exports your profile, friends, servers, open DM chats, shared media, connections, and OAuth apps into an organized `.zip`. | Paste into the console on discord.com or Discord Desktop |
 
 ## Ground rules for every tool
 
